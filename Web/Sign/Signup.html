@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="SignInUpStyle.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--  Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.19.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.19.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.19.1/firebase-database-compat.js"></script>
+  <script type="module" src="../firebase-config.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <div id="header"></div>
+  <br>
+  <img src="../Assets/Elements/palmtree-corners.svg" class="palmtree-bg" alt="Palm Trees">
+  <div class="form-wrapper">
+    <div class="form-grid">
+      <div class="form-left">
+        <h2 class="form-title">Sign up</h2>
+        <form id="signupForm" novalidate>
+          <!-- General form-wide error -->
+          <div class="error general-error" id="general-error"></div>
+      
+          <!-- Name -->
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="First and last name" required>
+          <span class="error" id="name-error"></span>
+      
+          <!-- Email -->
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="email@domain.com" required>
+          <span class="error" id="email-error"></span>
+      
+          <!-- Password -->
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="********" required minlength="8">
+          <span class="error" id="password-error"></span>
+      
+          <p>Already have an account? <a href="../Sign/Signin.html">Sign in</a></p>
+          <button type="submit" id="submit">SIGN UP</button>
+        </form>
+      </div>
+      
+      <div class="form-right">
+        <img src="../Assets/Elements/drone5.svg" class="drone-img" alt="Drone">
+      </div>
+    </div>
+  </div>
+  
+  <!-- Footer -->
+  <div class="footer">
+    AgriAi ⓒ 2024
+  </div>
+
+  <script type="module" src="../Sign/signup.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      fetch('../Include/Header.html')    
+       .then(res => res.text())
+        .then(data => document.getElementById('header').innerHTML = data);
+
+        fetch('../Include/Footer.html')
+        .then(res => res.text())
+        .then(data => document.getElementById('footer').innerHTML = data);
+    });
+  </script>
+</body>
+</html>

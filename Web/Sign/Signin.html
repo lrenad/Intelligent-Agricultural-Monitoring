@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign In</title>
+  <link rel="stylesheet" href="SignInUpStyle.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--  Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.19.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.19.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.19.1/firebase-database-compat.js"></script>
+  <script type="module" src="../firebase-config.js"></script>
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <img src="../Assets/Elements/palmtree-corners.svg" class="palmtree-bg" alt="Palm Trees">
+
+  <div class="form-wrapper">
+    <div class="form-grid">
+      <div class="form-left">
+        <h2 class="form-title">Sign In</h2>
+        
+        <form id="signInForm" novalidate>
+          <div class="error-message" id="general-error"></div>
+
+          <!-- Email -->
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="email@domain.com" required>
+          <span class="error-text" id="email-error"></span>
+
+          <!-- Password -->
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="********" required minlength="8">
+          <span class="error-text" id="password-error"></span>
+
+          <!-- Forgot Password Link -->
+          <a href="ForgotPassword.html">Forgot Password?</a>
+          <p>Create new account? <a href="../Sign/Signup.html">Sign up</a></p>
+
+          <button type="submit">SIGN IN</button>
+        </form>
+      </div>
+
+      <div class="form-right">
+        <img src="../Assets/Elements/drone5.svg" class="drone-img" alt="Drone">
+      </div>
+    </div>
+  </div>
+
+  <div id="footer"></div>
+
+  
+  <script type="module" src="../Sign/signin.js"></script>
+  
+  <!-- Header/Footer loader with error handling -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const loadComponent = async (elementId, path) => {
+        try {
+          const element = document.getElementById(elementId);
+          if (!element) return;
+          
+          const response = await fetch(path);
+          if (!response.ok) throw new Error('Network response was not ok');
+          element.innerHTML = await response.text();
+        } catch (error) {
+          console.error(`Error loading ${elementId}:`, error);
+        }
+      };
+
+      loadComponent('header', '../Include/Header.html');
+      loadComponent('footer', '../Include/Footer.html');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!-- Contact Us Page - Alanoud -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="Contactus.css">
+    <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN"
+    crossorigin="anonymous">
+    <script src="/Web/Script.js"></script>
+</head>
+<body>
+
+    <div id="header"></div>
+    
+
+    
+    <main>
+        <h1 class='title'>Contact Us</h1>
+        <div class="contact-container">
+            <div class="contact-card" style="border-left: 10px solid #487866">
+                <div class="content">
+                    <div class="contact-name" style="color: #487866"><h2>Dr. Nida Aslam</h2></div>
+                    <p><i class="fa fa-envelope" aria-hidden="true" style="color: #487866" ></i>
+                        <a href="mailto:naslam@iau.edu.sa"> naslam@iau.edu.sa</a></p>
+                    <p>
+                        <a href="https://www.linkedin.com/in/nida-aslam-75aa76253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">
+                        <i class="fa fa-linkedin" aria-hidden="true" style="color: #487866"></i> Nida Aslam
+                        </a>
+                    </p>
+                </div>
+            </div>
+            <div class="contact-card" >
+                <div class="content">
+                    <div class="contact-name"><h2>Alanoud Aldweesh</h2></div>
+                    <p><i class="fa fa-envelope" aria-hidden="true"></i> 
+                        <a href="mailto:2210003290@iau.edu.sa">2210003290@iau.edu.sa</a></p>
+                    <p>
+                        <a href="http://www.linkedin.com/in/mahabaaqil" target="_blank">
+                        <i class="fa fa-linkedin" aria-hidden="true"></i> Alanoud Aldweesh
+                        </a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="contact-card">
+               
+                <div class="content">
+                    <div class="contact-name"><h2>Sarah Alshaikhmohamed</h2></div>
+                    <p><i class="fa fa-envelope" aria-hidden="true"></i> 
+                        <a href="mailto:2200002479@iau.edu.sa">2200002479@iau.edu.sa</a></p>
+                    <p>
+                        <a href="http://linkedin.com/in/iam-renad-alharbi" target="_blank">
+                        <i class="fa fa-linkedin" aria-hidden="true"></i> Sarah Alshaikhmohamed
+                        </a>
+                    </p>
+                </div>
+            </div>
+            <div class="contact-card">
+               
+                <div class="content">
+                    <div class="contact-name"><h2>Maha Baaqil</h2></div>
+                    <p><i class="fa fa-envelope" aria-hidden="true"></i> 
+                        <a href="mailto:2210002540@iau.edu.sa">2210002540@iau.edu.sa</a></p>
+                    <p>
+                        <a href="http://www.linkedin.com/in/mahabaaqil" target="_blank">
+                        <i class="fa fa-linkedin" aria-hidden="true"></i> Maha Baaqil
+                    </a>
+                    </p>
+                </div>
+            </div>
+            <div class="contact-card">
+               
+                <div class="content">
+                    <div class="contact-name"><h2>Renad Alharbi</h2></div>
+                    <p><i class="fa fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:2210002476@iau.edu.sa"> 2210002476@iau.edu.sa</a></p>
+                    <p>
+                        <a href="http://linkedin.com/in/iam-renad-alharbi" target="_blank">
+                        <i class="fa fa-linkedin" aria-hidden="true"></i> Renad Alharbi
+                    </a>
+                    </p>
+                </div>
+            </div>
+            <div class="contact-card">
+               
+                <div class="content">
+                    <div class="contact-name"><h2>Fatimah Alkubaisi</h2></div>
+                    <p><i class="fa fa-envelope" aria-hidden="true"></i> 
+                        <a href="mailto:2200002479@iau.edu.sa">2200002479@iau.edu.sa</a></p>
+                    <p>
+                        <a href="https://sa.linkedin.com/in/fatimah-alkubaysi-8684612ab" target="_blank">
+                          <i class="fa fa-linkedin" aria-hidden="true"></i> Fatimah Alkubaisi
+                        </a>
+                      </p>
+                      
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+
+   
+     <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    fetch('../Include/Header.html')    
+     .then(res => res.text())
+      .then(data => document.getElementById('header').innerHTML = data);
+
+      fetch('../Include/Footer.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('footer').innerHTML = data);
+  });
+</script>
+
+
+
+</body>
+</html>

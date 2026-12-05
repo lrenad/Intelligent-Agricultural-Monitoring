@@ -1,0 +1,17 @@
+matplotlib==3.6.3
+numpy==1.24.0
+requests==2.31.0
+seaborn==0.11.2
+timm
+torch==2.0.1
+torchvision==0.15.2
+torchinfo
+torchmetrics
+sklearn
+going_modular
+sam
+collections
+importlib
+os
+shutil
+sys

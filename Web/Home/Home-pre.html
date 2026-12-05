@@ -1,0 +1,57 @@
+<!-- Home Page - Maha -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriAi - Home</title>
+  <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <div class="top-section">
+        <div class="logo-small-nav">
+          <img src="../Assets/Logo/svg/AgriAi logo.svg" alt="AgriAi Logo Small">
+          <div class="nav">
+            <a href="../Home/Home-pre.html">Home</a>
+            <a href="../Contact/Contactus.html">Contact us</a>
+            <a href="../Sign/Signin.html">Sign in</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="middle-section">
+        <div class="logo">
+          <img src="../Assets/Logo/svg/AgriAi logo.svg" alt="AgriAi Logo">
+        </div>
+        <p class="headline">
+          An intelligent automatic smart farm monitoring using Drone/Unmanned aerial vehicle (UAV)
+        </p>
+        <button class="signup-button" id="signupRedirect">Sign up</button>
+        <script>
+          document.getElementById('signupRedirect').addEventListener('click', function() {
+            window.location.href = "../Sign/Signup.html"; 
+          });
+        </script>
+
+
+      </div>
+
+      <div class="bottom-section">
+        <div class="brain-icon">
+          <img src="../Assets/Elements/pattern2 (1).svg" alt="Brain Icon">
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="image-wrapper">
+        <img src="../Assets/Photos/DALL·E 2024-11-13 20.32.51 - A realistic aerial view of dense palm groves in a Saudi Arabian landscape, with rows of tall, lush palm trees stretching out towards a backdrop of roc.webp" alt="Farm Image">
+        <div class="image-overlay"></div>
+      </div>
+    </div>
+    <div class="footer-text">AgriAi © 2024</div>
+  </div>
+</body>
+</html>

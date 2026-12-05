@@ -1,0 +1,44 @@
+<!-- Notifications Page - Sarah -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="./notifications.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="./notification.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <title>AgriAi</title>
+</head>
+<body>
+  <div id="header"></div>
+
+    <!--Content-->
+    <span class="title">Notifications</span>
+    <div class="container">
+        <div class="map" id="map" style="height: 500px;"></div>
+
+        <div class="noti">
+            <div class="timeline">  <!-- New notifications will be dynamically inserted here by JavaScript -->
+                <!-- Notifications will be inserted here by the real-time Firebase listener -->
+            </div>
+        </div>
+    </div>
+
+
+    <div id="footer"></div>
+
+   
+    <script>
+ document.addEventListener("DOMContentLoaded", function () {
+   fetch('../Include/Header.html')    
+    .then(res => res.text())
+     .then(data => document.getElementById('header').innerHTML = data);
+
+     fetch('../Include/Footer.html')
+     .then(res => res.text())
+     .then(data => document.getElementById('footer').innerHTML = data);
+ });
+</script>
+</body>
+</html>

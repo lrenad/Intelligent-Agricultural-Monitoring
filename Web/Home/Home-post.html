@@ -1,0 +1,56 @@
+<!-- Home Page - Maha -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriAi - Home</title>
+  <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="left">
+      <div id="header"></div>
+
+      <div class="middle-section">
+        <p class="headline">
+          An intelligent automatic smart farm monitoring using Drone/Unmanned aerial vehicle (UAV)
+        </p>
+        <button class="signup-button" id="notificationRedirect">Notification</button>
+        <script>
+          document.getElementById('notificationRedirect').addEventListener('click', function() {
+            window.location.href = "../Sign/Signin.html"; 
+          });
+        </script>
+      </div>
+
+      <div class="bottom-section">
+        <div class="brain-icon">
+          <img src="../Assets/Elements/pattern2 (1).svg" alt="Brain Icon">
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="image-wrapper">
+        <img src="../Assets/Photos/DALL·E 2024-11-13 20.32.51 - A realistic aerial view of dense palm groves in a Saudi Arabian landscape, with rows of tall, lush palm trees stretching out towards a backdrop of roc.webp" alt="Farm Image">
+        <div class="image-overlay"></div>
+      </div>
+    </div>
+    
+    <div class="footer-text">AgriAi © 2024</div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        fetch('../Include/Header.html')    
+         .then(res => res.text())
+          .then(data => document.getElementById('header').innerHTML = data);
+    
+          fetch('../Include/Footer.html')
+          .then(res => res.text())
+          .then(data => document.getElementById('footer').innerHTML = data);
+      });
+    </script>
+  </div>
+</body>
+</html>

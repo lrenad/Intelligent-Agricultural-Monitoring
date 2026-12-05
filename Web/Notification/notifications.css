@@ -1,0 +1,122 @@
+.title{
+    font-family: 'NeoTech-Medium';
+    font-size: 64px;
+    color: #487866;
+    text-align: left;
+    margin-left: 11%;
+    margin-top: 100px;
+    display: block;
+}
+
+.container{
+    display: flex;
+    gap: 5%;
+    overflow: visible;
+    flex-wrap: wrap;
+}
+
+.map{
+    width:700px;
+    height: 500px;
+    /* border: 1px solid; */
+    /* border-color: black; */
+    border-radius: 15px;
+    margin-left: 11%;
+    margin-top: 1.5%;
+    float: left;
+}
+
+.noti{
+    width:700px;
+    /* border: 1px solid; */
+    /* border-color: black; */
+    /* border-radius: 15px; */
+    margin-top: 1.5%;
+    float:right;
+    min-height: 500px;
+    overflow-y: auto;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-left: 17%;
+    margin-top:1%;
+    border-left: 4px solid #92826B;
+    padding-left: 20px;
+  }
+  
+  .event {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 40px;
+    position: relative;
+  }
+  
+  .time {
+    text-align: center;
+    margin-left: -22%;
+    font-family: 'NeoTech-Regular';
+    font-size: 18px;
+    color: #133328;
+    width: 90px;
+  }
+  
+  .date {
+    font-size: 12px;
+    font-family: 'NeoTech-Light';
+    color: #666666;
+  }
+  
+  .marker {
+    width: 20px;
+    height: 20px;
+    background-color: #92826B;
+    border-radius: 50%;
+    flex-shrink: 0;
+    z-index: 1;
+    margin-left: 16px;
+    margin-top: -5px;
+  }
+  
+  .content {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 650px;
+    margin-top: -23px;
+  }
+  
+  .alert {
+    font-family: 'NeoTech-Bold';
+    font-size: 20px;
+    float: left;
+    padding-left: 18px;
+    margin-right:100px;
+  }
+
+  .alert img{
+    width: 22px;
+    height: inherit;
+    margin-right: 12px;
+  }
+  
+  .content.red {
+    color: #BF3A3A;
+  }
+  
+  .content.green {
+    color: #487866;
+  }
+
+  .view-button {
+    background: linear-gradient(to right, rgba(72, 120, 102, 0.7), rgba(116, 142, 50, 0.7));
+    border: none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    font-family: 'NeoTech-Medium';
+  }  

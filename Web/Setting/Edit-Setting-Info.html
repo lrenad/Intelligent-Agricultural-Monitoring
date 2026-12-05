@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="Setting.css" />
+  <!-- Leaflet Location-->
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  
+  <title>Settings</title>
+</head>
+<body>
+  <div id="header"></div>
+
+  <div class="container">
+    <h1 class="title">Settings</h1>
+
+    <!-- USER INFORMATION SECTION -->
+    <div class="title-user">User Information</div>
+    <div class="user-info-card">
+      <!-- USER DISPLAY MODE -->
+      <div class="user-display" id="user-display">
+        <div class="edit-icon-container">
+          <img src="../Assets/Elements/edit-icon.svg" alt="Edit Icon" id="user-edit-icon">
+        </div>
+        <div class="info-row">
+          <span class="user-info-label">Name:</span>
+          <span class="info-value" id="user-display-name"></span>
+        </div>
+        <div class="info-row">
+          <span class="user-info-label" style="color:#487866;">Email:</span>
+          <span class="info-value" id="user-display-email"></span>
+        </div>
+      </div>
+
+      <!-- USER EDIT MODE -->
+      <div id="user-edit" class="user-edit" style="display: none;">
+        <p class="edit-row">
+          <span class="user-info-label">Name:</span>
+          <input type="text" id="user-name-input" value="">
+        </p>
+        <p class="edit-row">
+          <span class="user-info-label" style="color:#487866;">Email:</span>
+          <input type="email" id="user-email-input" value="">
+        </p>
+        <button class="save-btn" id="save-user-btn">
+          <img src="../Assets/Elements/save-btn.svg" alt="Save">
+        </button>
+      </div>
+    </div>
+
+    <!-- REGISTER FARM BUTTON -->
+    <a href="../Setting/Register-New-Farm.html">
+      <button>
+        <img class="div-wrapper" src="../Assets/Elements/register-btn.svg" alt="Button Image" id="no-farm-btn" />
+      </button>
+    </a>
+
+    <!-- FARM INFORMATION SECTION -->
+    <section id="edit-farm" style="display: none;">
+      <div class="title-farm">Farm Information</div>
+      <div class="farm-info-card">
+        <!-- FARM DISPLAY MODE -->
+        <div class="farm-display" id="farm-display">
+          <div class="edit-icon-container">
+            <img src="../Assets/Elements/edit-icon.svg" alt="Edit Icon" id="farm-edit-icon">
+          </div>
+          <div class="info-row">
+            <span class="info-label">Farm Name:</span>
+            <span class="info-value" id="farm-display-name"></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Owner Name:</span>
+            <span class="info-value" id="farm-display-owner"></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Farm Area (m²):</span>
+            <span class="info-value" id="farm-display-area"></span>
+          </div>
+          <div class="info-row"><span class="info-label">Employee:</span></div>
+          <div class="info-row">
+            <span class="info-label">Agricultural worker:</span>
+            <span class="info-value" id="display-agricultural-worker"></span>
+            <span class="info-label">Maintenance Worker:</span>
+            <span class="info-value" id="display-Maintenance-Worker"></span>
+            <span class="info-label">Animal Caretaker:</span>
+            <span class="info-value" id="display-Animal-Caretaker"></span>
+            <span class="info-label">House Keeper:</span>
+            <span class="info-value" id="display-house-keeper"></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Farm Type:</span>
+            <span class="info-value" id="display-farm-type"></span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Planets:</span>
+            <span class="info-value" id="Plants"></span>
+            <span class="info-label">Animals:</span>
+            <span class="info-value" id="display-animals"></span>
+          </div>
+          <div class="info-row"><span class="info-label">Location:</span></div>
+          <!-- <div class="map" id="location-map-display">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!..." 
+              width="100%" 
+              height="100%" 
+              frameborder="0" 
+              style="border:0;" 
+              allowfullscreen>
+            </iframe>
+          </div> -->
+          <div id="map" style="height: 400px; width: 100%;"></div>
+          <div id="location-info"></div>
+        </div>
+
+        <!-- FARM EDIT MODE -->
+        <div id="farm-edit" class="farm-edit" style="display: none;">
+         <p class="form-group">
+            <span class="edit-farm-label">Farm Name:</span>
+           <input type="text" id="farm-name-input">
+         </p>
+         <p class="form-group">
+            <span class="edit-farm-label">Owner Name:</span>
+            <input type="text" id="owner-name-input">
+         </p>
+         <p class="form-group">
+           <span class="edit-farm-label">Farm Area:</span>
+           <input type="number" id="area-input">
+         </p>
+         <p class="form-group">
+          <span class="edit-farm-label">Farm Type:</span>
+          <!-- Keep original ID but hide the input -->
+          <input type="text" id="farm-type-input" hidden>
+          <div class="checkbox-group">
+            <label class="checkbox-container">
+              <input type="checkbox" id="edit-checkbox-plant" />
+              <span class="checkmark"></span>
+              Plant-based
+            </label>
+            <label class="checkbox-container">
+              <input type="checkbox" id="edit-checkbox-animal" />
+              <span class="checkmark"></span>
+              Animal-based
+            </label>
+          </div>
+        </p>
+        
+        <p class="form-group">
+          <span class="edit-farm-label">Plants/Animals:</span>
+          <!-- Keep original IDs for final value collection -->
+          <input type="text" id="plants-input" hidden>
+          <input type="text" id="animals-input" hidden>
+        
+          <div class="select-container">
+            <select id="new-select-plants-animals">
+              <option disabled selected>Add Plants/Animals</option>
+              <option value="Palm">Palm</option>
+              <option value="Apple">Apple</option>
+              <option value="Cow">Cow</option>
+            </select>
+          </div>
+        
+          <div class="tag-container" id="new-tag-container"></div>
+        </p>
+
+        <!--Employee Fields -->
+        <p class="form-group">
+          <span class="edit-farm-label">Agricultural Worker:</span>
+          <input type="number" id="agricultural-worker-input" min="0">
+        </p>
+        <p class="form-group">
+          <span class="edit-farm-label">Maintenance Worker:</span>
+          <input type="number" id="maintenance-worker-input" min="0">
+        </p>
+        <p class="form-group">
+          <span class="edit-farm-label">Animal Caretaker:</span>
+          <input type="number" id="animal-caretaker-input" min="0">
+        </p>
+        <p class="form-group">
+          <span class="edit-farm-label">House Keeper:</span>
+          <input type="number" id="house-keeper-input" min="0">
+        </p>
+
+        <!-- Farm Location -->
+         
+       
+          <span class="info-label">Latitude:</span>
+          <span class="loc-input"> <input type="number" id="latitude-input" step="any" placeholder="Enter latitude"> </span>
+          <span class="info-label">Longitude:</span>
+           <span class="loc-input">  <input type="number" id="longitude-input" step="any" placeholder="Enter longitude"></span>
+        
+        <p class="form-group">
+          <span class="info-label">Click on map to set location:</span>
+        </p>
+        <div id="edit-map" style="height: 400px; border-radius: 10px; margin-bottom: 20px;"></div>
+        
+
+      <button class="save-btn" id="save-farm-btn">
+      <img src="../Assets/Elements/save-btn.svg" alt="Save">
+      </button>
+      </div>
+
+      </div>
+    </section>
+  </div>
+
+  <div id="footer"></div>
+
+  <!-- Firebase Handling -->
+  <script type="module" src="../Setting/Edit-Setting-Info.js"></script>
+  <script src="../Notification/notification.js"></script>
+
+  <!-- Header & Footer Fetch -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      fetch('../Include/Header.html')    
+        .then(res => res.text())
+        .then(data => document.getElementById('header').innerHTML = data);
+
+      fetch('../Include/Footer.html')
+        .then(res => res.text())
+        .then(data => document.getElementById('footer').innerHTML = data);
+    });
+  </script>
+</body>
+</html>

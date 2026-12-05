@@ -1,0 +1,259 @@
+/* NeoTech-Black */
+@font-face {
+  font-family: 'NeoTech-Black';
+  src: url('../Assets/Fonts/NeoTech-Black.woff2') format('woff2');
+  font-style: normal;
+}
+
+/* NeoTech-Bold */
+@font-face {
+  font-family: 'NeoTech-Bold';
+  src: url('../Assets/Fonts/NeoTech-Bold.woff2') format('woff2');
+  font-style: normal;
+}
+
+/* NeoTech-Medium */
+@font-face {
+  font-family: 'NeoTech-Medium';
+  src: url('../Assets/Fonts/NeoTech-Medium.woff2') format('woff2');
+  font-style: normal;
+}
+
+/* NeoTech-Regular */
+@font-face {
+  font-family: 'NeoTech-Regular';
+  src: url('../Assets/Fonts/NeoTech.woff2') format('woff2');
+  font-style: normal;
+}
+
+/* NeoTech-Light */
+@font-face {
+  font-family: 'NeoTech-Light';
+  src: url('../Assets/Fonts/NeoTech-Light.woff2') format('woff2');
+  font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'NeoTech-Regular';
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    overflow: hidden; 
+  }
+  
+
+  .palmtree-bg {
+
+    position: absolute;
+    width: 100vw;
+    height: auto; /*edit from renad*/
+    left: 0;
+    top: 0;
+    background: #FFFFFF;
+    opacity: 0.7;
+  }
+
+
+.form-wrapper {
+    margin-top: 6vh;
+    position: relative;
+    width: 640px; 
+    height: 480px; 
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px; 
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ffffff50;
+    overflow: hidden;
+    z-index: 0;
+    box-sizing: border-box;
+    background: linear-gradient(90deg, rgba(72, 120, 102, 0.7) 0%, rgba(116, 142, 50, 0.7) 100%);
+  }
+  
+  
+  .form-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 115%; 
+    top: -10px;    
+    object-fit: cover;
+    z-index: -1;
+    background-color: transparent;
+  
+  }
+  
+  
+  .form-grid {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    box-sizing: border-box;
+    z-index: 1;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .form-left {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+  }
+  
+  
+  
+  
+  .form-right {
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .drone-img {
+    width: 310px;               
+    height: auto;
+    position: absolute;
+    left: 54%;                  
+    top: 18%;                   
+    transform: translateX(-10%);
+    z-index: 1;
+    margin-left: 19px;
+  }
+  
+  
+  
+  input {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-family: 'NeoTech-Regular';
+    background-color: white;
+    color: #333;
+  }
+  
+  input::placeholder {
+    color: #aaa;
+  }
+  
+  label, p, a {
+    font-size: 13px;
+    color: white;
+  }
+  
+  a {
+    font-weight: bold;
+    color: #ccefff;
+    text-decoration: none;
+  }
+  
+  button {
+    background-color: #487866;
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+    font-family: 'NeoTech-Medium';
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  
+  
+
+  .form-title {
+    font-family: 'NeoTech-Medium';
+    font-size: 28px;
+    color: white;
+    margin: 0 0 20px 0; 
+  }
+  
+
+  .error, .error-text{
+    color: #BF3A3A;
+    font-size: 16px;
+    height: 14px;
+    display: block;
+    margin: -4px 0 6px 0; 
+  }
+  
+  .general-error {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  /* Header */
+.header {
+    background-color: #fff;
+    font-family: 'NeoTech-Regular';
+    font-size: 18px; 
+    width: 100%;
+    padding: 10px 20px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+  }
+  
+  .header table {
+    width: 100%;
+  }
+  
+  .header td {
+    vertical-align: middle;
+  }
+  
+  .tabs {
+    text-align: left;
+  }
+  
+  .tabs a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #133328;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+  }
+  
+  .tabs a.active {
+    border-color: #92826B;
+    color: #92826B;
+  }
+  
+  /* Footer */
+  .footer {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    text-align: left;
+    font-family: 'NeoTech-Medium';
+    color: #487866;
+    font-size: 16px;
+    background-color: white;
+    border-radius: 12px;
+    z-index: 10;
+  }
